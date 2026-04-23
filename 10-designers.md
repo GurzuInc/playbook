@@ -90,3 +90,7 @@ Work with developers during implementation. Adjust based on technical constraint
 > ### The Designer's Principle
 >
 > AI helps move fast in structure and exploration, but all critical decisions — **UX clarity, usability, and information architecture** — are manually validated. **AI generates options; designers make choices.**
+
+---
+
+**Next:** [Chapter 11: Tooling Stack →](./11-tooling-stack.md)

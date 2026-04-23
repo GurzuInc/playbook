@@ -35,3 +35,7 @@ For security-critical code (authentication, authorization, encryption, data vali
 > ### Security Is Everyone's Responsibility
 >
 > These policies are not just for DevOps or AI engineers. Every developer, designer, and QA professional who uses an AI tool is responsible for understanding what data they are sharing and with whom. **When in doubt, ask before pasting.**
+
+---
+
+**Next:** [Chapter 13: AI Usage Policy →](./13-ai-usage-policy.md)

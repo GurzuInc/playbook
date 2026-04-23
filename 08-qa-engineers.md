@@ -50,3 +50,7 @@ Each `SKILL.md` contains framework-specific conventions: how to write selectors,
 > ### QA's Evolving Role
 >
 > AI is shifting QA from **"write tests"** to **"design test strategy."** The mechanical work of writing test code is increasingly automated. The valuable work — deciding what to test, assessing risk, exploratory testing, and validating that tests actually prove correctness rather than just exercising code paths — remains deeply human.
+
+---
+
+**Next:** [Chapter 9: AI Engineers →](./09-ai-engineers.md)

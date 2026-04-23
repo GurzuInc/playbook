@@ -101,3 +101,7 @@ A `GUARDRAILS.md` file provides persistent safety constraints for AI agents oper
 > ### DevOps Summary
 >
 > DevOps is the highest-stakes role for AI-augmented engineering. The three-layer security model, IaC scanning gates, secrets lifecycle, and policy-as-code are not optional — they are the infrastructure equivalent of the quality gates in Chapter 5. **AI makes it faster to provision infrastructure. It also makes it faster to misconfigure it.**
+
+---
+
+**Next:** [Chapter 8: QA Engineers →](./08-qa-engineers.md)

@@ -25,3 +25,7 @@ The tooling landscape is evolving rapidly. The following represents a practical 
 > ### Tooling Review Cadence
 >
 > Review this stack quarterly. The AI tooling landscape changes fast enough that a tool that was best-in-class six months ago may have been surpassed. The AI engineer role (Chapter 9) owns this review process.
+
+---
+
+**Next:** [Chapter 12: Security, Privacy & Compliance →](./12-security-privacy-and-compliance.md)

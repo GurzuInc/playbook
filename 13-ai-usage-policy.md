@@ -36,3 +36,7 @@ AI tools should be used to **enhance the quality** of your work, not to create t
 > ### The Standard
 >
 > Use AI the way a skilled craftsperson uses a power tool: **deliberately, with respect for what it can and cannot do, and with full accountability for the result.**
+
+---
+
+**Next:** [Chapter 14: Measuring Impact →](./14-measuring-impact.md)

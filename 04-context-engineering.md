@@ -216,3 +216,7 @@ git add CLAUDE.md .github/copilot-instructions.md .cursor/rules/project.mdc
 > ### Chapter Summary
 >
 > Context engineering is the highest-leverage investment in AI-augmented development. A well-maintained `CLAUDE.md` and file ecosystem means the AI starts every session already knowing your conventions, boundaries, and patterns. Without it, you spend the first 20% of every session re-teaching the AI things it should already know.
+
+---
+
+**Next:** [Chapter 5: Code, Review, and Commit →](./05-code-review-and-commit.md)

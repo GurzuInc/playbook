@@ -23,3 +23,7 @@
 ## Reporting Cadence
 
 The **AI engineer role** (Chapter 9) produces a **quarterly report** on these metrics, with trends over time and recommendations for adjustments to tooling, workflow, or training.
+
+---
+
+**Next:** [Appendix A: Sources & References →](./appendix-sources-and-references.md)

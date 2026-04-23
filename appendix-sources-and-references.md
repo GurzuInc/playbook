@@ -33,3 +33,7 @@ This playbook draws on research and best practices from the following sources:
 ---
 
 *— End of Playbook —*
+
+---
+
+**Back to:** [Table of Contents](./README.md)

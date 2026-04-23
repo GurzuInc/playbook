@@ -45,3 +45,7 @@ Not every change carries the same risk. A dependency version bump and an authent
 ### These Principles Are Referenced Throughout
 
 Chapters 3–5 show how these principles translate into daily workflows. The role playbooks (Chapters 6–10) show how each discipline applies them. If you remember nothing else from this playbook, remember these six principles.
+
+---
+
+**Next:** [Chapter 3: Spec-Driven Development →](./03-spec-driven-development.md)

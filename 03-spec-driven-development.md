@@ -75,3 +75,7 @@ This pushes the AI to reflect on its output relative to the spec, catching omiss
 > ### SDD Across Tools
 >
 > **Kiro IDE** defaults to three steering files and generates specs via its agent. **GitHub Spec Kit** uses a `constitution.md` plus a `/specs` directory. **Claude Code** achieves the same via `CLAUDE.md`, subagents, and slash commands. Pick the tool that fits your stack; follow the process.
+
+---
+
+**Next:** [Chapter 4: Context Engineering →](./04-context-engineering.md)

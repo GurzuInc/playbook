@@ -18,3 +18,7 @@ AI engineers at Gurzu occupy a dual role: they build AI-powered products and fea
 > ### AI Engineer's Unique Responsibility
 >
 > AI engineers are the bridge between the AI tools and the rest of the team. When a developer struggles with an AI tool, the first question is not "is this developer doing it wrong?" but **"is our context engineering good enough?"** The AI engineer's job is to make the rest of the team successful with AI — through better `CLAUDE.md` files, better skills, better prompts, and better training.
+
+---
+
+**Next:** [Chapter 10: Designers →](./10-designers.md)

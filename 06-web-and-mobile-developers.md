@@ -19,3 +19,7 @@ Web and mobile developers are the largest group of AI tool users at Gurzu. The p
 > ### Frontend-Specific Caution
 >
 > AI-generated UI code often looks correct but fails on accessibility, responsive behavior, and edge states. Always test generated components across screen sizes, with keyboard navigation, and with screen readers. **AI does not test what it cannot see.**
+
+---
+
+**Next:** [Chapter 7: DevOps Engineers →](./07-devops-engineers.md)

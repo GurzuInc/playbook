@@ -45,3 +45,7 @@ Notice what is **not** in the AI's column: architecture decisions, security judg
 ### What This Means in Practice
 
 Every chapter that follows is built on this model. **Spec-Driven Development** (Chapter 3) is how you delegate effectively. **Context Engineering** (Chapter 4) is how you give the AI the knowledge it needs. **Code review practices** (Chapter 5) are how you review rigorously. The **role playbooks** (Chapters 6–10) show how each discipline applies delegate-review-own to their specific work.
+
+---
+
+**Next:** [Chapter 2: Core Principles →](./02-core-principles.md)

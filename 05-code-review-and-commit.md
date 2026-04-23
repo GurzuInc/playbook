@@ -94,3 +94,7 @@ The first four gates are fully automated and binary: they either pass or they bl
 > ### Chapter Summary
 >
 > The execution loop is: prompt with structure (5.1) → AI generates code → automated review catches mechanical issues (5.2, Layer 1) → human review catches architectural and business logic issues (5.2, Layer 2) → hooks enforce quality at commit time (5.3) → quality gates must all pass before merge (5.4). Every step reinforces the delegate-review-own model from Chapter 1.
+
+---
+
+**Next:** [Chapter 6: Web & Mobile Developers →](./06-web-and-mobile-developers.md)
