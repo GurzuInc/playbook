@@ -1,49 +1,38 @@
-# AI-Augmented Engineering Playbook
+# Gurzu Playbook
 
-## Core Thesis
+A living collection of playbooks that define how we work at Gurzu — our principles, workflows, and standards across disciplines. Each playbook is a self-contained guide on a specific topic, maintained by the team and updated as our practices evolve.
 
-Generation is getting cheap. Judgment is getting scarce. This playbook exists because AI doesn't change what good engineering is — it changes how fast you can do it wrong. The teams that win are the ones that pair AI speed with human judgment, not the ones that generate the most code.
+## Purpose
 
-## Who this playbook is for
+Playbooks exist so that:
 
-Every engineer, designer, and QA professional at Gurzu. Whether you're writing React components, configuring Terraform, designing user flows, or building AI pipelines — this document defines how we work with AI tools responsibly, effectively, and at a level of quality our clients trust.
+- New team members can ramp up quickly with shared context.
+- Teams make consistent decisions without reinventing the wheel.
+- Our standards stay explicit, reviewable, and improvable.
+- Clients and partners can understand how we operate.
 
-Read this before you:
+## Playbooks
 
-- Introduce AI tools into a project
-- Set up a new repository with AI workflows
-- Review AI-generated code
-- Define testing or review standards that involve AI
-- Onboard a new team member into an AI-augmented codebase
+- [AI-Augmented Engineering](./a-augmented-engineering/README.md) — How we work with AI tools across engineering, design, and QA: principles, workflows, role-specific guidance, and governance.
 
-## Table of Contents
+_More playbooks will be added here as they are authored._
 
-### Part 1 — Foundation
+## Structure
 
-1. [Why AI-Augmented Engineering](./01-why-ai-augmented-engineering.md)
-2. [Core Principles](./02-core-principles.md)
+Each playbook lives in its own folder under this repository and contains:
 
-### Part 2 — The Workflow
+- A `README.md` with the overview and table of contents.
+- Numbered or named chapter files covering the topic in depth.
+- Any supporting appendices, references, or assets.
 
-3. [Spec-Driven Development](./03-spec-driven-development.md)
-4. [Context Engineering](./04-context-engineering.md)
-5. [Code, Review, and Commit](./05-code-review-and-commit.md)
+## Contributing
 
-### Part 3 — Role Playbooks
+Playbooks are meant to evolve. If something is outdated, unclear, or missing:
 
-6. [Web & Mobile Developers](./06-web-and-mobile-developers.md)
-7. [DevOps Engineers](./07-devops-engineers.md)
-8. [QA Engineers](./08-qa-engineers.md)
-9. [AI Engineers](./09-ai-engineers.md)
-10. [Designers](./10-designers.md)
+1. Open a pull request with the proposed change.
+2. Keep edits focused — one topic or chapter per PR when possible.
+3. Prefer concrete examples and lived experience over abstract rules.
 
-### Part 4 — Governance & Operations
+## Ownership
 
-11. [Tooling Stack](./11-tooling-stack.md)
-12. [Security, Privacy & Compliance](./12-security-privacy-and-compliance.md)
-13. [AI Usage Policy](./13-ai-usage-policy.md)
-14. [Measuring Impact](./14-measuring-impact.md)
-
-### Appendix
-
-- [A. Sources & References](./appendix-sources-and-references.md)
+Playbooks are owned collectively by the teams that practice them. When in doubt, ask in the relevant team channel before making substantial structural changes.
