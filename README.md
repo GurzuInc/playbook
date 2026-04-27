@@ -19,6 +19,7 @@ Playbooks exist so that:
 - [Sales](./sales/README.md) — How we run our sales process end to end: from lead to qualification, proposal, contract, and repeat business.
 - [Product Design](./product-design/README.md) — How we approach product design at Gurzu: framing problems, shaping requirements, and running design inside an agile cadence.
 - [DevOps & SRE](./devops-and-sre/README.md) — How we ship and run software reliably: source control, CI/CD, containers, hybrid cloud, infrastructure-as-code, monitoring, backups, scalability, and security.
+- [QA & Automated Testing](./qa-and-automated-testing/README.md) — How we run QA at Gurzu: STLC, test plans, defect tracking, code freeze, design QA, and automation across web, mobile, non-functional, and cross-platform testing.
 
 _More playbooks will be added here as they are authored._
 
