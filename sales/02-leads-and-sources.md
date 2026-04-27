@@ -11,6 +11,7 @@ Referrals are, by far, our strongest source of new projects.
 - **More than 80% of our new clients come from referrals** — from previous clients, current clients, and our network.
 - A smaller share of clients find us on the internet. On the internet, people typically discover us through:
   - The company [website](https://gurzu.com)
+  - [LinkedIn](https://www.linkedin.com/company/gurzu-inc/)
   - [DesignRush](https://www.designrush.com/agency/profile/gurzu)
   - [Clutch](https://clutch.co/profile/gurzu)
 
