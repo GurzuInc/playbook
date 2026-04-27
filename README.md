@@ -20,6 +20,7 @@ Playbooks exist so that:
 - [Product Design](./product-design/README.md) — How we approach product design at Gurzu: framing problems, shaping requirements, and running design inside an agile cadence.
 - [DevOps & SRE](./devops-and-sre/README.md) — How we ship and run software reliably: source control, CI/CD, containers, hybrid cloud, infrastructure-as-code, monitoring, backups, scalability, and security.
 - [QA & Automated Testing](./qa-and-automated-testing/README.md) — How we run QA at Gurzu: STLC, test plans, defect tracking, code freeze, design QA, and automation across web, mobile, non-functional, and cross-platform testing.
+- [Mobile Development](./mobile-development/README.md) — How we build and run mobile apps end to end: requirement gathering, planning, design, sprint-based development, QA, App Store / Play Store deployment, handover, and long-term support and maintenance.
 
 _More playbooks will be added here as they are authored._
 
