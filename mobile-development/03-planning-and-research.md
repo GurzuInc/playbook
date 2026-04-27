@@ -50,9 +50,9 @@ Mobile applications can be developed for different platforms — **iOS, Android,
 - **Development resources**
 - **Technical considerations**
 
-For example, based on requirements, one can go with **native app development** or with a **cross-platform** approach.
+For example, based on requirements, one can go with **native app development** (Kotlin for Android, Swift for iOS — typical when we need deep platform integration like CoreNFC, ARKit, or specific BLE behavior for a wearable client) or with a **cross-platform** approach (Flutter or React Native — typical when the client wants a single codebase for both stores, e.g. a travel-tech booking app or a fintech wallet shipping to iOS and Android together).
 
-The team also lists out **frameworks or libraries** required to achieve the desired output. For example: UI frameworks, architecture, version control (GitHub, GitLab), code metrics, development boards, and so on.
+The team also lists out **frameworks or libraries** required to achieve the desired output. For example: UI frameworks, state management and architecture choices, version control (GitHub, GitLab), code metrics tooling, CI runners, and the device matrix the project will be tested on.
 
 ### Resource planning
 

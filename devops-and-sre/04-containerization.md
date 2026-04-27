@@ -30,10 +30,12 @@ A clean Dockerfile is part of the deliverable — small, layered for cacheabilit
 
 ### Why we use Docker Compose
 
-- **Manage multiple services easily** — app, database, cache, queue, all defined in one place.
-- **Simplify development environments** — new contributors can get a full stack running with a single command.
+- **Manage multiple services easily** — for a typical Rails app at Gurzu, Compose runs the web app, PostgreSQL, Redis, and a background worker side-by-side from a single `docker-compose.yml`.
+- **Simplify development environments** — new contributors can get a full stack running with a single command, no "works on my machine" debugging on day one.
 - **Start full application stacks** with one command (`docker compose up`).
 - **Configure networking and volumes** between containers explicitly.
+
+For production rollouts of those same Rails services, we typically promote the same Docker image with **Kamal**, so the artifact you ran locally is the one that ships.
 
 ## What good container hygiene looks like
 

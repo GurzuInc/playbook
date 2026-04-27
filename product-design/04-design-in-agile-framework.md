@@ -8,9 +8,9 @@ The main tool of agile development is **iteration** — a process where a set of
 
 **Scrum**, for example, implements **Sprints**:
 
-- Sprints are fixed periods, generally **1–2 weeks long**.
-- During a sprint, the development team completes a certain part of the functionality and achieves pre-established goals.
-- At the end of each sprint, design and built work is shared with the customer for feedback.
+- Sprints are fixed periods, generally **1–2 weeks long** (Gurzu projects most commonly run 2-week sprints).
+- During a sprint, the development team completes a certain part of the functionality and achieves pre-established goals — for instance, "ship the hotel-search flow with mock pricing data" in week 1, then "wire it to the live Amadeus integration" in week 2.
+- At the end of each sprint, design and built work is shared with the customer for feedback — usually as a working build distributed via Firebase App Distribution, TestFlight, or a staging URL.
 
 ## Why this works for design
 

@@ -10,10 +10,10 @@ This chapter covers company-wide security policies that apply to every role, not
 
 ### Practical rules
 
-- Do not paste client database schemas, API keys, or environment variables into any AI chat interface.
+- Do not paste client database schemas, API keys, or environment variables into any AI chat interface. This includes things like Rails `config/credentials.yml.enc` content, AWS access keys, Firebase service-account JSON, Apple App Store / Play Store signing keys, and Amadeus / payment-gateway sandbox credentials.
 - Do not upload client documents, contracts, or internal communications to AI tools unless the tool has a zero-data-retention agreement in place.
 - Use API-based access (not copy-paste) for any workflow that touches client data. API access can be configured with data retention controls that chat interfaces cannot.
-- When using AI for code review, ensure the review tool's data handling policy is compatible with client agreements.
+- When using AI for code review, ensure the review tool's data handling policy is compatible with the client's agreement — fintech and healthcare-adjacent engagements at Gurzu often have stricter data-handling clauses than the default consumer-product setup.
 
 ## 12.2 AI Tool Data Retention
 

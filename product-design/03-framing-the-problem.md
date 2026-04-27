@@ -29,7 +29,7 @@ Good design starts with a well-framed problem. Before jumping into flows or scre
 
 Skipping this stage is the single most expensive mistake in product design. Every unasked question here becomes a rewrite, a missed requirement, or a feature nobody uses.
 
-A good framing output is usually a short document — a page or two — that any engineer, designer, or stakeholder on the team can read and walk away with the same understanding of _what we are solving and why_.
+A good framing output is usually a short document — a page or two — that any engineer, designer, or stakeholder on the team can read and walk away with the same understanding of _what we are solving and why_. For a travel-tech booking flow, a fintech remittance app, or an IoT sensor dashboard, that document looks different in details but identical in shape: who, what, why, what success looks like, and what is explicitly out of scope.
 
 Only once the problem is framed and validated do we move into the [agile design process](./04-design-in-agile-framework.md).
 

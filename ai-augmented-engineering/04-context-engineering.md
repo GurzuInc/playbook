@@ -125,7 +125,7 @@ When instructions explain **why** a convention exists, the AI makes better decis
 |---|---|
 | Use date-fns for dates. | Use date-fns instead of moment.js because moment.js is deprecated and adds 300KB to the bundle. |
 | Don't use useEffect for API calls. | Don't use useEffect for API calls. Use React Query because it handles caching, deduplication, and error states that useEffect requires manual implementation for. |
-| Follow our coding standards. | Use snake_case for Python, camelCase for TypeScript. Use absolute imports from `@/` prefix. Never use default exports — named exports improve tree-shaking and IDE autocomplete. |
+| Follow our coding standards. | For Rails: snake_case for Ruby, follow `rubocop-rails-omakase`, run `brakeman` and `bundler-audit` before any auth or payment-related PR. For TypeScript: camelCase, named exports only (improves tree-shaking and IDE autocomplete), absolute imports from `@/` prefix. |
 
 ### Use Boundary Markers for Clarity
 

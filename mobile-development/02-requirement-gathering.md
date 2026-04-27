@@ -45,9 +45,9 @@ By the end of requirement gathering, we should have:
 
 - **Listen first.** Spend most of the early conversations understanding the problem, not pitching solutions.
 - **Write things down as we go.** Verbal agreements drift; written notes don't.
-- **Surface assumptions.** When something is unspoken or implicit ("of course it'll work offline"), say it out loud and confirm it.
+- **Surface assumptions.** When something is unspoken or implicit — "of course the booking flow will work offline at airports," "of course the wallet supports cross-border KYC," "of course the BLE wearable pairs in under 3 seconds" — say it out loud and confirm it.
 - **Be honest about gaps.** If something can't be answered yet, mark it explicitly as "to be decided" instead of guessing.
-- **Right-size the questions.** A small internal app does not need the same depth of legal and monetization conversation as a consumer fintech app.
+- **Right-size the questions.** A small internal field-ops app does not need the same depth of legal and monetization conversation as a consumer fintech wallet or a regulated travel booking app.
 
 ---
 

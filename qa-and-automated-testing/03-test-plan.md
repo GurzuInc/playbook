@@ -42,7 +42,7 @@ We build a test plan in eight steps:
 - **Write the plan early** — during the [Requirement Analysis](./02-stlc.md#1-requirement-analysis) phase, not after testing has already started.
 - **Keep it living.** Update it as scope, schedule, or environments change. A stale test plan is worse than no test plan.
 - **Make it readable** to people outside QA — developers, PMs, and clients should be able to read it without a translator.
-- **Right-size it.** A two-week project does not need a 20-page test plan. A six-month enterprise build does.
+- **Right-size it.** A two-week throwaway prototype does not need a 20-page test plan; a six-month travel-tech booking platform with payment integration does.
 
 ---
 

@@ -19,7 +19,7 @@ Alongside the documents, the goal of this stage is to **demonstrate in detail** 
 
 - Walking the client through the proposal live, not just emailing a PDF.
 - Showing a **low-fidelity mockup** to make the solution tangible — wireframes, sketches, or a simple flow diagram are enough.
-- Mapping features to business outcomes ("this module reduces onboarding time from X to Y"), not just to functionality.
+- Mapping features to **business outcomes**, not just functionality. For example: "this Amadeus-integrated search module replaces the spreadsheet-based booking flow, cutting agent processing time per reservation," or "this KYC module gets new wallet users from sign-up to first transaction in a single session instead of three days."
 - Being explicit about **assumptions and risks** so they are visible now, not surprises later.
 
 ## Why low-fi is enough

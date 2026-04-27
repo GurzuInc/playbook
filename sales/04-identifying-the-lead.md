@@ -24,10 +24,10 @@ The buyer has **clearly defined the goal or challenge** to be addressed. They ar
 
 ### Decision
 
-The buyer has already decided on a **solution category**. For example, they may have written a pros/cons list of specific offerings and are choosing the one that best meets their needs.
+The buyer has already decided on a **solution category**. For example, a travel-tech founder who has decided to build a custom booking platform (rather than buy off-the-shelf) and is now comparing Gurzu against two other agencies on portfolio, communication, and price.
 
 - They are comparing vendors, not approaches.
-- Our job is to demonstrate fit clearly and concretely.
+- Our job is to demonstrate fit clearly and concretely — pointing at relevant work in their domain (travel tech, fintech, IoT, AD tech, computer vision) where we have shipped similar systems.
 
 Recognizing which stage a lead is in tells us how to run the conversation.
 

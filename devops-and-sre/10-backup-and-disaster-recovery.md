@@ -19,9 +19,9 @@ A backup is only as good as the restore. **A backup that has never been restored
 
 - **Automate backups.** Manual backup processes get skipped, especially under pressure.
 - **Define RPO and RTO explicitly.**
-  - **RPO (Recovery Point Objective)** — how much data are we willing to lose in a worst case (e.g. last 1 hour of changes)?
-  - **RTO (Recovery Time Objective)** — how quickly must we be back online (e.g. within 1 hour)?
-  - These numbers drive backup frequency, replication strategy, and infrastructure choices.
+  - **RPO (Recovery Point Objective)** — how much data are we willing to lose in a worst case? For a fintech wallet processing live transactions, this is typically minutes; for a marketing site, it can be hours.
+  - **RTO (Recovery Time Objective)** — how quickly must we be back online? An OTA booking platform during peak season is held to a much tighter RTO than an internal admin tool.
+  - These numbers drive backup frequency, replication strategy, and infrastructure choices, and they should be agreed in writing with the client before launch — not improvised during an incident.
 - **Encrypt backups.** Backups contain the same sensitive data as production — they must be protected with the same rigor (encryption at rest, restricted access).
 - **Off-site copies.** At least one backup copy lives in a different geographic location from the primary system.
 - **Test restores regularly.** Periodic restore drills verify that backups are usable, complete, and within RTO.

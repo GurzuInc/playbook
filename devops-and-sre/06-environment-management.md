@@ -49,7 +49,7 @@ The closer staging is to production, the more useful it is. We aim for parity in
 - **No shared state across environments.** Production data does not flow to dev/staging without explicit, documented handling (anonymization, scrubbing, or sampling).
 - **Configuration is environment-specific, secrets are environment-specific.** Dev, staging, and production use different credentials — always.
 - **Feature flags for risky changes.** Risky features are rolled out behind flags, not by deploying different code to different environments.
-- **Promotion, not rebuilding.** The same artifact (e.g. Docker image) is promoted from staging to production — not rebuilt at each stage.
+- **Promotion, not rebuilding.** The same artifact is promoted from staging to production — not rebuilt at each stage. For a Rails service, that means the exact Docker image Kamal deployed to staging is the one Kamal rolls into production; for a mobile app, it means the build a tester approved on Firebase App Distribution / TestFlight is the one promoted to the Play Store / App Store.
 
 ---
 

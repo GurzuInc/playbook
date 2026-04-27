@@ -40,6 +40,8 @@ A small startup MVP and a high-traffic enterprise platform need very different i
 - Same observability and security posture.
 - Different infrastructure footprints — sized to actual need, ready to grow.
 
+Concretely, the same Rails-on-Kamal architecture we use for an early-stage Gurzu MVP can grow into a multi-region OTT/CTV ad platform serving millions of impressions, or a travel platform that scales from a single tour operator to a regional booking engine — by adding instances, replicas, and CDN layers, not by replatforming.
+
 ---
 
 Previous: [← Backup & Disaster Recovery](./10-backup-and-disaster-recovery.md) | Next: [Security & Data Protection →](./12-security-and-data-protection.md)

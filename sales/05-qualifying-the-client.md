@@ -8,10 +8,10 @@ Once we have identified the potential client, the next step is to figure out whe
 
 Before taking the conversation further with a potential client, we need to answer the following as a company:
 
-- **Does the requirement meet our company norms?** — Is the nature of the product, industry, or use case aligned with the kind of work we take on?
-- **Do we have an NDA for similar applications signed with any other clients?** — Are there conflicts, exclusivity clauses, or competitive concerns that would prevent us from taking this on?
+- **Does the requirement meet our company norms?** — Is the nature of the product, industry, or use case aligned with the kind of work we take on (typically travel tech, fintech, IoT, AD tech, computer vision, and adjacent domains)?
+- **Do we have an NDA for similar applications signed with any other clients?** — Are there conflicts, exclusivity clauses, or competitive concerns that would prevent us from taking this on (especially common in fintech and travel-tech where two clients may be direct competitors)?
 - **Are we in a state to take up the work?** — Capacity, calendar, timing, and parallel commitments.
-- **Do we have the required skill sets?** — Languages, frameworks, domain expertise, and any specialized knowledge the product needs.
+- **Do we have the required skill sets?** — Languages and frameworks (Ruby on Rails, React/Next.js, Flutter, React Native, Kotlin, Swift, Python), domain expertise (e.g. Amadeus/GDS for travel, KYC and payments for fintech, BLE/NFC for wearables), and any specialized knowledge the product needs.
 - **Do we have the required team?** — Not just the skills on paper, but actual people available to staff the engagement.
 
 ## How to run the qualification check

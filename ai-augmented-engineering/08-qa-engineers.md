@@ -20,8 +20,8 @@ Beyond the core practices, AI enables several testing approaches that were previ
 | Practice | Implementation |
 |---|---|
 | **Shift-left testing** | AI converts requirements directly into test cases before implementation begins. QA reviews these generated test cases for completeness and correctness, ensuring acceptance criteria are fully covered before a single line of code is written. |
-| **Data-driven testing** | AI generates structured test data (JSON, CSV) covering normal cases, boundary values, and edge cases. QA validates data quality and adds domain-specific scenarios that AI might miss — culturally specific inputs, industry-specific formats, and real-world messy data patterns. |
-| **API testing** | AI creates API test scripts (e.g., Postman collections, pytest suites) from API specs or OpenAPI definitions. QA reviews for authentication edge cases, rate limiting behavior, and error response validation that AI often undercovers. |
+| **Data-driven testing** | AI generates structured test data (JSON, CSV) covering normal cases, boundary values, and edge cases. QA validates data quality and adds domain-specific scenarios that AI might miss — for Gurzu projects this often means non-Latin names and addresses for travel-tech, real-world IBAN/SWIFT formats and currency edge cases for fintech, and noisy sensor readings for IoT. |
+| **API testing** | AI creates API test scripts (e.g., Postman collections, pytest suites, RSpec request specs for our Rails APIs) from API specs or OpenAPI definitions. QA reviews for authentication edge cases, rate limiting behavior, and error response validation that AI often undercovers. |
 | **A/B testing** | AI helps compare multiple versions by analyzing test results, identifying statistical significance, and generating comparison reports. QA defines the success criteria and interprets results in business context. |
 | **Load testing** | AI helps generate load test scenarios and analyze results for bottlenecks. QA defines realistic load profiles based on production traffic patterns and interprets results against SLA requirements. |
 

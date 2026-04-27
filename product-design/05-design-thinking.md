@@ -25,7 +25,7 @@ At Gurzu, design thinking sessions should involve, at minimum:
 
 The goal of this stage is to gain an **empathic understanding** of the problem you are trying to solve. This typically involves:
 
-- **Consulting experts** — people who already know the domain or user group well.
+- **Consulting experts** — people who already know the domain or user group well. For a travel-tech project, this might be a tour operator who has spent ten years building itineraries by spreadsheet; for a fintech wallet, a compliance officer who knows exactly which KYC steps regulators care about.
 - **Engaging and empathizing with people** — users, operators, stakeholders — to understand their experiences, motivations, and frustrations.
 - Setting aside assumptions long enough to actually _listen_.
 

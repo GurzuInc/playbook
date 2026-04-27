@@ -27,17 +27,17 @@ For these, our primary tool is **JMeter**.
 
 ### What we typically test with JMeter
 
-- **API endpoints** under varying load levels.
+- **API endpoints** under varying load levels — for example, the search and pricing APIs of a travel booking platform under simulated peak-season traffic.
 - **Page load and response times** for web applications.
-- **Concurrent user scenarios** — N users performing realistic flows in parallel.
-- **System limits** — finding the throughput at which latency or error rates spike.
+- **Concurrent user scenarios** — N users performing realistic flows in parallel, such as a fintech wallet's sign-up + KYC + first-transfer flow run by 500 simulated users at once.
+- **System limits** — finding the throughput at which latency or error rates spike, so we know the headroom before launch.
 
 ## How we run non-functional tests
 
 - **Against a production-like environment.** Performance numbers from a tiny dev box are not meaningful. We run load tests against staging or a dedicated performance environment with parity to production.
 - **From outside the system.** Tests run from a separate machine (or set of machines) so the load generator does not steal resources from the system under test.
 - **With realistic data and traffic patterns.** Empty databases, single-user scenarios, and uniform request patterns produce misleadingly good numbers.
-- **With clear pass/fail criteria.** Before running a test, we define what "good" looks like — for example, "p95 latency under 500ms with 200 concurrent users."
+- **With clear pass/fail criteria.** Before running a test, we define what "good" looks like — for example, "p95 latency on the hotel-search endpoint under 500ms with 200 concurrent users," agreed with the client up front.
 - **As part of release readiness for high-traffic systems.** Non-functional regressions are caught before launch, not after.
 
 ## Practices we follow

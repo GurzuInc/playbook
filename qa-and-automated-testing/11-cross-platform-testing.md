@@ -35,7 +35,7 @@ Cross-platform testing is how we make sure our applications work consistently ac
 
 We don't test on _every_ device — we test on the **right** devices.
 
-- **Use real analytics.** Pick the device, browser, and OS matrix based on the application's actual user data — not on what's most popular globally.
+- **Use real analytics.** Pick the device, browser, and OS matrix based on the application's actual user data — not on what's most popular globally. A travel-tech client serving a South Asian audience will skew heavily Android with mid-range devices; a North American AD-tech dashboard will skew desktop Chrome and Safari on iOS.
 - **Cover the long tail with reasoning, not exhaustively.** If 1% of users are on an old browser, a basic check is enough; deep coverage isn't.
 - **Mix automated and manual.** Critical flows are automated across the matrix where possible; visual and exploratory checks remain a human task.
 

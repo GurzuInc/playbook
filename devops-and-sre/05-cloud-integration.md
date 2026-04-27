@@ -16,9 +16,9 @@ This hybrid approach gives us the best balance of:
 
 We utilize AWS cloud services for:
 
-- **Auto-scaling applications** — automatically increasing or decreasing compute capacity based on system load.
+- **Auto-scaling applications** — automatically increasing or decreasing compute capacity based on system load (typical for AD-tech impression pipelines and seasonal travel-tech traffic spikes).
 - **High-traffic systems** — leveraging scalable compute and load balancing to maintain performance during peak usage.
-- **Global content delivery** — using distributed content delivery networks to reduce latency for users in different regions.
+- **Global content delivery** — using distributed content delivery networks to reduce latency for users in different regions, with Cloudflare R2 commonly fronting our Rails Active Storage assets.
 - **Disaster recovery and redundancy** — replicating infrastructure across multiple availability zones to ensure service continuity.
 - **Backup and archival storage** — secure and durable storage for application data, logs, and system backups.
 - **Managed infrastructure services** — managed databases, storage, and networking services that reduce operational complexity.
