@@ -18,6 +18,7 @@ Playbooks exist so that:
 - [AI-Augmented Engineering](./a-augmented-engineering/README.md) — How we work with AI tools across engineering, design, and QA: principles, workflows, role-specific guidance, and governance.
 - [Sales](./sales/README.md) — How we run our sales process end to end: from lead to qualification, proposal, contract, and repeat business.
 - [Product Design](./product-design/README.md) — How we approach product design at Gurzu: framing problems, shaping requirements, and running design inside an agile cadence.
+- [DevOps & SRE](./devops-and-sre/README.md) — How we ship and run software reliably: source control, CI/CD, containers, hybrid cloud, infrastructure-as-code, monitoring, backups, scalability, and security.
 
 _More playbooks will be added here as they are authored._
 
