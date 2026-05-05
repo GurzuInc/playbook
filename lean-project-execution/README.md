@@ -1,7 +1,5 @@
 # Lean Project Execution Playbook
 
-> **Version 1.0**
-
 ## Core Thesis
 
 **Lean execution is about clarity, speed, and discipline — not ceremony.**
