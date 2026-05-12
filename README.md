@@ -21,6 +21,7 @@ Playbooks exist so that:
 - [DevOps & SRE](./devops-and-sre/README.md) — How we ship and run software reliably: source control, CI/CD, containers, hybrid cloud, infrastructure-as-code, monitoring, backups, scalability, and security.
 - [QA & Automated Testing](./qa-and-automated-testing/README.md) — How we run QA at Gurzu: STLC, test plans, defect tracking, code freeze, design QA, and automation across web, mobile, non-functional, and cross-platform testing.
 - [Mobile Development](./mobile-development/README.md) — How we build and run mobile apps end to end: requirement gathering, planning, design, sprint-based development, QA, App Store / Play Store deployment, handover, and long-term support and maintenance.
+- [Lean Project Execution](./lean-project-execution/README.md) — How we run projects with a lean approach: weekly cycles, small batches, single sources of truth in Basecamp and GitHub, and the discipline that keeps teams shipping value every week.
 
 _More playbooks will be added here as they are authored._
 
