@@ -37,6 +37,15 @@ Design is not a separate phase that happens before the sprint starts — it move
 
 _(The original internal diagram of design thinking + agile ceremonies lives in our design repository and can be linked here when available.)_
 
+# 4.1 Modern Agile Design Practices
+While traditional design processes are valuable, it is not always necessary to strictly follow every conventional step. In agile environments, spending excessive time on lengthy wireframing or overly detailed early-stage screens can slow down iteration and reduce momentum.
+
+Today, AI-powered design tools such as Figma Make, Stitch (which I personally use for fast iteration) and other rapid prototyping platforms help accelerate parts of the design workflow. These tools allow designers to quickly explore ideas, generate layouts, and iterate on concepts within seconds. Instead of investing long hours creating low-value deliverables, teams can focus more on refining ideas, validating flows, and improving the overall user experience through faster iterations.
+
+One important lesson learned during the design process was the need for strong Information Architecture (IA) early on. In some cases, continuing design work without a clearly documented IA created confusion around screen hierarchy, navigation flow, and feature relationships. Relying only on mental mapping or “breadcrumbs” made it difficult to track how screens connected across the product.
+
+A well-defined Information Architecture should take priority over producing large numbers of screens. Clear user flows, navigation structures, and screen relationships create a stronger foundation for scalable design systems and smoother collaboration between design and development teams. Once the structure is clear, visual design and iteration become significantly more efficient and consistent.
+
 ## What to watch out for
 
 - **Big-bang design.** Spending 6 weeks on pixel-perfect screens before anyone writes code. The point of agile is to avoid this.
